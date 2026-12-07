@@ -40,51 +40,6 @@
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
 
-.project-feature {
-    display: grid;
-    gap: 1.5rem;
-    align-items: center;
-    padding-bottom: 1.5rem;
-
-    .project-description {
-        min-width: 0;
-
-        h3:first-child {
-            margin-top: 0;
-        }
-
-        p:last-child {
-            margin-bottom: 0;
-        }
-    }
-
-    .project-preview {
-        display: block;
-        width: 100%;
-        max-width: 21rem;
-        margin: 0;
-
-        a:first-child {
-            display: block;
-        }
-
-        img {
-            display: block;
-            width: 100%;
-            height: auto;
-            border-radius: 0.25rem;
-        }
-
-        figcaption {
-            margin: 0.5rem 0 0;
-        }
-    }
-
-    @include breakpoint($medium) {
-        grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
-    }
-}
-
 .paper-box {
     display: grid;
     gap: 1.25rem;

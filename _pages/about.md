@@ -15,8 +15,11 @@ My research focuses on computer vision and low-level vision, particularly effici
 
 ## Projects {#projects}
 
-<div class="project-feature">
-  <div class="project-description" markdown="1">
+<div class="paper-box">
+  <a class="paper-box-image" href="{{ '/images/projects/bluepixel-figure-1.webp' | relative_url }}" target="_blank" rel="noopener">
+    <img src="{{ '/images/projects/bluepixel-figure-1-preview.webp' | relative_url }}" width="1176" height="416" loading="lazy" decoding="async" alt="Text-editing example from BluePixel Figure 1, replacing Genesis with Exodus. Open the full figure.">
+  </a>
+  <div class="paper-box-text" markdown="1">
 
 ### [BluePixel: Toward Native 4K Agentic Image Editing](https://tech.vivo.com/BluePixel/)
 
@@ -29,12 +32,6 @@ BluePixel is an instruction-driven image editor that takes native 4K images as i
 [Hugging Face Model](https://huggingface.co/openvivo/BluePixel-Turbo) · [Project & Demo](https://tech.vivo.com/BluePixel/) · [Technical Report](https://arxiv.org/abs/2610.19882) · [Code](https://github.com/vivo/BluePixel)
 
   </div>
-  <figure class="project-preview">
-    <a href="{{ '/images/projects/bluepixel-figure-1.webp' | relative_url }}" target="_blank" rel="noopener">
-      <img src="{{ '/images/projects/bluepixel-figure-1.webp' | relative_url }}" width="1176" height="1523" loading="lazy" decoding="async" alt="BluePixel Figure 1 showing before-and-after examples of text, pose, composition, expression, and lighting edits">
-    </a>
-    <figcaption>Editing examples from <a href="https://arxiv.org/pdf/2610.19882v2#page=2">Figure 1 of the technical report</a>.</figcaption>
-  </figure>
 </div>
 
 ## Publications {#publications}
