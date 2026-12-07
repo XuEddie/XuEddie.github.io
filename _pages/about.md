@@ -17,6 +17,12 @@ My research focuses on computer vision and low-level vision, particularly effici
 
 <small><sup>&#42;</sup> Equal contribution.</small>
 
+<div class="paper-box">
+  <a class="paper-box-image" href="{{ '/images/publications/omnisf.webp' | relative_url }}" target="_blank" rel="noopener">
+    <img src="{{ '/images/publications/omnisf.webp' | relative_url }}" width="1200" height="620" loading="lazy" decoding="async" alt="OmniSF architecture with spatial-frequency modulation and fusion">
+  </a>
+  <div class="paper-box-text" markdown="1">
+
 ### [Rethinking Omni Spatial-Frequency Representation for Efficient Face Super-Resolution](https://doi.org/10.1109/TIP.2026.3730840)
 
 **Yunzhe Xu**<sup>&#42;</sup>, Chen Zhao<sup>&#42;</sup>, Zhizhou Chen, Kai Zhang, Jian Yang, Ying Tai<br>
@@ -24,6 +30,15 @@ My research focuses on computer vision and low-level vision, particularly effici
 [Paper](https://doi.org/10.1109/TIP.2026.3730840)
 
 OmniSF combines spatial and frequency representations for efficient face super-resolution on resource-constrained devices.
+
+  </div>
+</div>
+
+<div class="paper-box">
+  <a class="paper-box-image" href="{{ '/images/publications/err-tpami.webp' | relative_url }}" target="_blank" rel="noopener">
+    <img src="{{ '/images/publications/err-tpami.webp' | relative_url }}" width="1200" height="513" loading="lazy" decoding="async" alt="TPAMI ERR architecture for progressive ultra-high-definition image restoration">
+  </a>
+  <div class="paper-box-text" markdown="1">
 
 ### [From Zero to Detail: A Progressive Spectral Decoupling Paradigm for UHD Image Restoration with New Benchmark](https://doi.org/10.1109/TPAMI.2026.3691530)
 
@@ -33,6 +48,15 @@ Chen Zhao<sup>&#42;</sup>, **Yunzhe Xu**<sup>&#42;</sup>, Zhizhou Chen, Enxuan G
 
 We restore ultra-high-definition images in three frequency stages and introduce LSUHDIR, a benchmark for evaluating restoration across multiple degradations.
 
+  </div>
+</div>
+
+<div class="paper-box">
+  <a class="paper-box-image" href="{{ '/images/publications/ultrahr-100k.webp' | relative_url }}" target="_blank" rel="noopener">
+    <img src="{{ '/images/publications/ultrahr-100k.webp' | relative_url }}" width="575" height="288" loading="lazy" decoding="async" alt="UltraHR-100K dataset mosaic from the left panel of Figure 1">
+  </a>
+  <div class="paper-box-text" markdown="1">
+
 ### [UltraHR-100K: Enhancing UHR Image Synthesis with A Large-Scale High-Quality Dataset](https://proceedings.neurips.cc/paper_files/paper/2025/hash/0506ad3d1bcc8398a920db9340f27fe4-Abstract-Conference.html)
 
 Chen Zhao<sup>&#42;</sup>, En Ci<sup>&#42;</sup>, **Yunzhe Xu**<sup>&#42;</sup>, Tiehan Fan, Shanyan Guan, Yanhao Ge, Jian Yang, Ying Tai<br>
@@ -41,6 +65,15 @@ Chen Zhao<sup>&#42;</sup>, En Ci<sup>&#42;</sup>, **Yunzhe Xu**<sup>&#42;</sup>,
 
 We curate 100,000 high-resolution, captioned images and propose frequency-aware post-training for finer detail in text-to-image generation.
 
+  </div>
+</div>
+
+<div class="paper-box">
+  <a class="paper-box-image" href="{{ '/images/publications/err-cvpr.webp' | relative_url }}" target="_blank" rel="noopener">
+    <img src="{{ '/images/publications/err-cvpr.webp' | relative_url }}" width="1171" height="498" loading="lazy" decoding="async" alt="CVPR ERR architecture with zero-, low-, and high-frequency restoration stages">
+  </a>
+  <div class="paper-box-text" markdown="1">
+
 ### [From Zero to Detail: Deconstructing Ultra-High-Definition Image Restoration from Progressive Spectral Perspective](https://openaccess.thecvf.com/content/CVPR2025/html/Zhao_From_Zero_to_Detail_Deconstructing_Ultra-High-Definition_Image_Restoration_from_Progressive_CVPR_2025_paper.html)
 
 Chen Zhao<sup>&#42;</sup>, Zhizhou Chen<sup>&#42;</sup>, **Yunzhe Xu**, Enxuan Gu, Jian Li, Zili Yi, Qian Wang, Jian Yang, Ying Tai<br>
@@ -48,6 +81,9 @@ Chen Zhao<sup>&#42;</sup>, Zhizhou Chen<sup>&#42;</sup>, **Yunzhe Xu**, Enxuan G
 [Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Zhao_From_Zero_to_Detail_Deconstructing_Ultra-High-Definition_Image_Restoration_from_Progressive_CVPR_2025_paper.html) · [Code](https://github.com/NJU-PCALab/ERR)
 
 We introduce ERR, a progressive frequency-decomposition framework for ultra-high-definition image restoration.
+
+  </div>
+</div>
 
 ## Education {#education}
 

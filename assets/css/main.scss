@@ -41,50 +41,42 @@
 @import "print";
 
 .paper-box {
-    display: flex;
-    justify-content: left;
-    align-items: center;
-    flex-direction: row;
-    flex-wrap: wrap;
-    border-bottom: 1px #efefef solid;
-    padding: 2em 0 2em 0;
-    
+    display: grid;
+    gap: 1.25rem;
+    align-items: start;
+    border-bottom: 1px solid #efefef;
+    padding: 1.5rem 0;
 
-    .paper-box-image{
-        justify-content: center;
-        display: flex;
+    .paper-box-image {
+        display: block;
         width: 100%;
-        order: 2;
+        max-width: 30rem;
+
         img {
-            max-width: 400px;
-            box-shadow: 3px 3px 6px #888;
-            object-fit: cover;
+            display: block;
+            width: 100%;
+            height: auto;
+            border: 1px solid #e9ecef;
+            border-radius: 0.25rem;
         }
     }
-    
-    .paper-box-text{
-        max-width: 100%;
-        order: 1;
+
+    .paper-box-text {
+        min-width: 0;
+
+        h3:first-child {
+            margin-top: 0;
+        }
+
+        p:last-child {
+            margin-bottom: 0;
+        }
     }
-    
+
     @include breakpoint($medium) {
-        .paper-box-image{
-            justify-content: left;
-            min-width: 200px;
-            max-width: 40%;
-            order: 1;
-        }
-        
-        .paper-box-text{
-            justify-content: left;
-            padding-left: 2em;
-            max-width: 60%;
-            order: 2;
-        }
-
+        grid-template-columns: minmax(0, 34%) minmax(0, 1fr);
+        align-items: center;
     }
-
-
 }
 
 $scroll_offset : 2em;
