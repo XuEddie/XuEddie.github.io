@@ -17,7 +17,7 @@ My research focuses on computer vision and low-level vision, particularly effici
 
 <div class="paper-box paper-box--project">
   <a class="paper-box-image" href="{{ '/images/projects/bluepixel-figure-1.webp' | relative_url }}" target="_blank" rel="noopener">
-    <img src="{{ '/images/projects/bluepixel-figure-1-two-examples.webp' | relative_url }}" width="942" height="659" loading="lazy" decoding="async" alt="Two before-and-after examples from BluePixel Figure 1: text replacement and pose editing. Open the full figure.">
+    <img src="{{ '/images/projects/bluepixel-figure-1-poster.webp' | relative_url }}" width="1155" height="436" loading="lazy" decoding="async" alt="BluePixel Figure 1 before-and-after comparison: a man in an Iron Man mask is recast in an action movie poster. Open the full figure.">
   </a>
   <div class="paper-box-text" markdown="1">
 
