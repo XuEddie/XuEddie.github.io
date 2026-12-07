@@ -13,6 +13,29 @@ I am a master's student in Computer Science and Technology at the [School of Int
 
 My research focuses on computer vision and low-level vision, particularly efficient image restoration, face super-resolution, and high-resolution image generation. I am interested in how spatial and frequency-domain representations can improve image quality under practical compute constraints.
 
+## Projects {#projects}
+
+<div class="project-feature">
+  <div class="project-description" markdown="1">
+
+### [BluePixel: Toward Native 4K Agentic Image Editing](https://tech.vivo.com/BluePixel/)
+
+*vivo BluePixel Team · Research Internship*
+
+BluePixel is an instruction-driven image editor that takes native 4K images as input and produces native 4K edits.
+
+**My contribution.** I handled the **50-to-4-step distillation and post-training** and trained the released **BluePixel-Turbo** checkpoint end to end.
+
+[Hugging Face Model](https://huggingface.co/openvivo/BluePixel-Turbo) · [Project & Demo](https://tech.vivo.com/BluePixel/) · [Technical Report](https://arxiv.org/abs/2610.19882) · [Code](https://github.com/vivo/BluePixel)
+
+  </div>
+  <figure class="project-preview">
+    <img src="{{ '/images/projects/bluepixel-input.webp' | relative_url }}" width="660" height="440" loading="lazy" decoding="async" alt="Before editing: a man in a white shirt beside a horse with a cream saddle pad">
+    <img src="{{ '/images/projects/bluepixel-output.webp' | relative_url }}" width="660" height="440" loading="lazy" decoding="async" alt="After editing: a closer view with the man's shirt changed to a brown tunic and the saddle pad changed to red leather">
+    <figcaption>Input and edited result from the <a href="https://tech.vivo.com/BluePixel/#showcase-title">official BluePixel demo</a>.</figcaption>
+  </figure>
+</div>
+
 ## Publications {#publications}
 
 <small><sup>&#42;</sup> Equal contribution.</small>
