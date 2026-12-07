@@ -30,9 +30,10 @@ BluePixel is an instruction-driven image editor that takes native 4K images as i
 
   </div>
   <figure class="project-preview">
-    <img src="{{ '/images/projects/bluepixel-input.webp' | relative_url }}" width="660" height="440" loading="lazy" decoding="async" alt="Before editing: a man in a white shirt beside a horse with a cream saddle pad">
-    <img src="{{ '/images/projects/bluepixel-output.webp' | relative_url }}" width="660" height="440" loading="lazy" decoding="async" alt="After editing: a closer view with the man's shirt changed to a brown tunic and the saddle pad changed to red leather">
-    <figcaption>Input and edited result from the <a href="https://tech.vivo.com/BluePixel/#showcase-title">official BluePixel demo</a>.</figcaption>
+    <a href="{{ '/images/projects/bluepixel-figure-1.webp' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/images/projects/bluepixel-figure-1.webp' | relative_url }}" width="1176" height="1523" loading="lazy" decoding="async" alt="BluePixel Figure 1 showing before-and-after examples of text, pose, composition, expression, and lighting edits">
+    </a>
+    <figcaption>Editing examples from <a href="https://arxiv.org/pdf/2610.19882v2#page=2">Figure 1 of the technical report</a>.</figcaption>
   </figure>
 </div>
 
