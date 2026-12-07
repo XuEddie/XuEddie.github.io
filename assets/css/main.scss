@@ -97,6 +97,10 @@ h1:before, .anchor:before {
     margin-top: -$scroll_offset;
 }
 
+.page__content h2[id] {
+    scroll-margin-top: 4rem;
+}
+
 .badge {
     padding-left: 1rem;
     padding-right: 1rem;

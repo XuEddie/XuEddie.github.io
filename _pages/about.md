@@ -1,58 +1,61 @@
 ---
 permalink: /
-title: ""
-excerpt: ""
+title: "Yunzhe Xu"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
+# Yunzhe Xu (徐云哲) {#about-me}
 
-<span class='anchor' id='about-me'></span>
+I am a master's student in Computer Science and Technology at the [School of Intelligence Science and Technology](https://is.nju.edu.cn/is_en/), Nanjing University. I received my bachelor's degree in Intelligence Science and Technology from Nanjing University in 2026.
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. Suspendisse condimentum, libero vel tempus mattis, risus risus vulputate libero, elementum fermentum mi neque vel nisl. Maecenas facilisis maximus dignissim. Curabitur mattis vulputate dui, tincidunt varius libero luctus eu. Mauris mauris nulla, scelerisque eget massa id, tincidunt congue felis. Sed convallis tempor ipsum rhoncus viverra. Pellentesque nulla orci, accumsan volutpat fringilla vitae, maximus sit amet tortor. Aliquam ultricies odio ut volutpat scelerisque. Donec nisl nisl, porttitor vitae pharetra quis, fringilla sed mi. Fusce pretium dolor ut aliquam consequat. Cras volutpat, tellus accumsan mattis molestie, nisl lacus tempus massa, nec malesuada tortor leo vel quam. Aliquam vel ex consectetur, vehicula leo nec, efficitur eros. Donec convallis non urna quis feugiat.
+My research focuses on computer vision and low-level vision, particularly efficient image restoration, face super-resolution, and high-resolution image generation. I am interested in how spatial and frequency-domain representations can improve image quality under practical compute constraints.
 
-My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>).
+## Publications {#publications}
 
+<small><sup>*</sup> Equal contribution.</small>
 
-# 🔥 News
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+### [Rethinking Omni Spatial-Frequency Representation for Efficient Face Super-Resolution](https://doi.org/10.1109/TIP.2026.3730840)
 
-# 📝 Publications 
+**Yunzhe Xu**<sup>*</sup>, Chen Zhao<sup>*</sup>, Zhizhou Chen, Kai Zhang, Jian Yang, Ying Tai<br>
+*IEEE Transactions on Image Processing (TIP), 2026*<br>
+[Paper](https://doi.org/10.1109/TIP.2026.3730840)
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+OmniSF combines spatial and frequency representations for efficient face super-resolution on resource-constrained devices.
 
-[Deep Residual Learning for Image Recognition](https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf)
+### [From Zero to Detail: A Progressive Spectral Decoupling Paradigm for UHD Image Restoration with New Benchmark](https://doi.org/10.1109/TPAMI.2026.3691530)
 
-**Kaiming He**, Xiangyu Zhang, Shaoqing Ren, Jian Sun
+Chen Zhao<sup>*</sup>, **Yunzhe Xu**<sup>*</sup>, Zhizhou Chen, Enxuan Gu, Kai Zhang, Xiaoming Liu, Jian Yang, Ying Tai<br>
+*IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2026*<br>
+[Paper](https://doi.org/10.1109/TPAMI.2026.3691530) · [arXiv](https://arxiv.org/abs/2604.15654) · [Code](https://github.com/NJU-PCALab/ERR)
 
-[**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-</div>
-</div>
+We restore ultra-high-definition images in three frequency stages and introduce LSUHDIR, a benchmark for evaluating restoration across multiple degradations.
 
-- [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**
+### [UltraHR-100K: Enhancing UHR Image Synthesis with A Large-Scale High-Quality Dataset](https://proceedings.neurips.cc/paper_files/paper/2025/hash/0506ad3d1bcc8398a920db9340f27fe4-Abstract-Conference.html)
 
-# 🎖 Honors and Awards
-- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+Chen Zhao<sup>*</sup>, En Ci<sup>*</sup>, **Yunzhe Xu**<sup>*</sup>, Tiehan Fan, Shanyan Guan, Yanhao Ge, Jian Yang, Ying Tai<br>
+*Conference on Neural Information Processing Systems (NeurIPS), 2025*<br>
+[Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/0506ad3d1bcc8398a920db9340f27fe4-Abstract-Conference.html) · [arXiv](https://arxiv.org/abs/2510.20661) · [Code & Dataset](https://github.com/NJU-PCALab/UltraHR-100k)
 
-# 📖 Educations
-- *2019.06 - 2022.04 (now)*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2015.09 - 2019.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+We curate 100,000 high-resolution, captioned images and propose frequency-aware post-training for finer detail in text-to-image generation.
 
-# 💬 Invited Talks
-- *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/)
+### [From Zero to Detail: Deconstructing Ultra-High-Definition Image Restoration from Progressive Spectral Perspective](https://openaccess.thecvf.com/content/CVPR2025/html/Zhao_From_Zero_to_Detail_Deconstructing_Ultra-High-Definition_Image_Restoration_from_Progressive_CVPR_2025_paper.html)
 
-# 💻 Internships
-- *2019.05 - 2020.02*, [Lorem](https://github.com/), China.
+Chen Zhao<sup>*</sup>, Zhizhou Chen<sup>*</sup>, **Yunzhe Xu**, Enxuan Gu, Jian Li, Zili Yi, Qian Wang, Jian Yang, Ying Tai<br>
+*IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2025*<br>
+[Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Zhao_From_Zero_to_Detail_Deconstructing_Ultra-High-Definition_Image_Restoration_from_Progressive_CVPR_2025_paper.html) · [Code](https://github.com/NJU-PCALab/ERR)
+
+We introduce ERR, a progressive frequency-decomposition framework for ultra-high-definition image restoration.
+
+## Education {#education}
+
+- **Nanjing University** · M.S. in Computer Science and Technology · Sep 2026–present
+- **Nanjing University** · B.S. in Intelligence Science and Technology · Sep 2022–Jun 2026
+
+## Honors and Awards {#honors-and-awards}
+
+- Silver Award, 21st Nanjing University Programming Contest · 2025
+- National Scholarship for Undergraduates · 2024
+- Outstanding Student, Nanjing University · 2024
