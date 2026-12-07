@@ -15,11 +15,11 @@ My research focuses on computer vision and low-level vision, particularly effici
 
 ## Publications {#publications}
 
-<small><sup>*</sup> Equal contribution.</small>
+<small><sup>&#42;</sup> Equal contribution.</small>
 
 ### [Rethinking Omni Spatial-Frequency Representation for Efficient Face Super-Resolution](https://doi.org/10.1109/TIP.2026.3730840)
 
-**Yunzhe Xu**<sup>*</sup>, Chen Zhao<sup>*</sup>, Zhizhou Chen, Kai Zhang, Jian Yang, Ying Tai<br>
+**Yunzhe Xu**<sup>&#42;</sup>, Chen Zhao<sup>&#42;</sup>, Zhizhou Chen, Kai Zhang, Jian Yang, Ying Tai<br>
 *IEEE Transactions on Image Processing (TIP), 2026*<br>
 [Paper](https://doi.org/10.1109/TIP.2026.3730840)
 
@@ -27,7 +27,7 @@ OmniSF combines spatial and frequency representations for efficient face super-r
 
 ### [From Zero to Detail: A Progressive Spectral Decoupling Paradigm for UHD Image Restoration with New Benchmark](https://doi.org/10.1109/TPAMI.2026.3691530)
 
-Chen Zhao<sup>*</sup>, **Yunzhe Xu**<sup>*</sup>, Zhizhou Chen, Enxuan Gu, Kai Zhang, Xiaoming Liu, Jian Yang, Ying Tai<br>
+Chen Zhao<sup>&#42;</sup>, **Yunzhe Xu**<sup>&#42;</sup>, Zhizhou Chen, Enxuan Gu, Kai Zhang, Xiaoming Liu, Jian Yang, Ying Tai<br>
 *IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2026*<br>
 [Paper](https://doi.org/10.1109/TPAMI.2026.3691530) · [arXiv](https://arxiv.org/abs/2604.15654) · [Code](https://github.com/NJU-PCALab/ERR)
 
@@ -35,7 +35,7 @@ We restore ultra-high-definition images in three frequency stages and introduce 
 
 ### [UltraHR-100K: Enhancing UHR Image Synthesis with A Large-Scale High-Quality Dataset](https://proceedings.neurips.cc/paper_files/paper/2025/hash/0506ad3d1bcc8398a920db9340f27fe4-Abstract-Conference.html)
 
-Chen Zhao<sup>*</sup>, En Ci<sup>*</sup>, **Yunzhe Xu**<sup>*</sup>, Tiehan Fan, Shanyan Guan, Yanhao Ge, Jian Yang, Ying Tai<br>
+Chen Zhao<sup>&#42;</sup>, En Ci<sup>&#42;</sup>, **Yunzhe Xu**<sup>&#42;</sup>, Tiehan Fan, Shanyan Guan, Yanhao Ge, Jian Yang, Ying Tai<br>
 *Conference on Neural Information Processing Systems (NeurIPS), 2025*<br>
 [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/0506ad3d1bcc8398a920db9340f27fe4-Abstract-Conference.html) · [arXiv](https://arxiv.org/abs/2510.20661) · [Code & Dataset](https://github.com/NJU-PCALab/UltraHR-100k)
 
@@ -43,7 +43,7 @@ We curate 100,000 high-resolution, captioned images and propose frequency-aware 
 
 ### [From Zero to Detail: Deconstructing Ultra-High-Definition Image Restoration from Progressive Spectral Perspective](https://openaccess.thecvf.com/content/CVPR2025/html/Zhao_From_Zero_to_Detail_Deconstructing_Ultra-High-Definition_Image_Restoration_from_Progressive_CVPR_2025_paper.html)
 
-Chen Zhao<sup>*</sup>, Zhizhou Chen<sup>*</sup>, **Yunzhe Xu**, Enxuan Gu, Jian Li, Zili Yi, Qian Wang, Jian Yang, Ying Tai<br>
+Chen Zhao<sup>&#42;</sup>, Zhizhou Chen<sup>&#42;</sup>, **Yunzhe Xu**, Enxuan Gu, Jian Li, Zili Yi, Qian Wang, Jian Yang, Ying Tai<br>
 *IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2025*<br>
 [Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Zhao_From_Zero_to_Detail_Deconstructing_Ultra-High-Definition_Image_Restoration_from_Progressive_CVPR_2025_paper.html) · [Code](https://github.com/NJU-PCALab/ERR)
 
