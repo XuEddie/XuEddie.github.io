@@ -106,13 +106,18 @@ We introduce ERR, a progressive frequency-decomposition framework for ultra-high
   </div>
 </div>
 
-## Education {#education}
-
-- **Nanjing University** · M.S. in Computer Science and Technology · Sep 2026–present
-- **Nanjing University** · B.S. in Intelligence Science and Technology · Sep 2022–Jun 2026
-
 ## Honors and Awards {#honors-and-awards}
 
 - Silver Award, 21st Nanjing University Programming Contest · 2025
 - National Scholarship for Undergraduates · 2024
 - Outstanding Student, Nanjing University · 2024
+
+## Education {#education}
+
+- **Nanjing University** · M.S. in Computer Science and Technology · Sep 2026–present
+- **Nanjing University** · B.S. in Intelligence Science and Technology · Sep 2022–Jun 2026
+
+## Internships {#internships}
+
+- **Research Intern**, vivo BluePixel Team · 2026.04–2026.11<br>
+  Focused on multimodal post-training.
