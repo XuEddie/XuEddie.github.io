@@ -46,7 +46,7 @@ BluePixel is an instruction-driven image editor that takes native 4K images as i
 
 ### [MoRE-OPD: Mixture of Reward Experts with On-Policy Distillation for Image Editing](https://openreview.net/forum?id=VhgZyX2wwP)
 
-**Yunzhe Xu** (co-first author)<br>
+Xin Li<sup>&#42;</sup>, **Yunzhe Xu**<sup>&#42;</sup>, Yanhao Ge, Wei Li, Shuning Xu, Ying Tai, Shanyan Guan<br>
 *International Conference on Learning Representations (ICLR), 2027*<br>
 [OpenReview](https://openreview.net/forum?id=VhgZyX2wwP)
 
