@@ -125,9 +125,8 @@ We introduce ERR, a progressive frequency-decomposition framework for ultra-high
 
 ## Honors and Awards {#honors-and-awards}
 
-- Silver Award, 21st Nanjing University Programming Contest · 2025
-- National Scholarship for Undergraduates · 2024
-- Outstanding Student, Nanjing University · 2024
+- *2026.06* **Outstanding Graduate**, Nanjing University
+- *2024.12* **National Scholarship**, Ministry of Education of China
 
 ## Education {#education}
 
