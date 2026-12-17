@@ -39,6 +39,23 @@ BluePixel is an instruction-driven image editor that takes native 4K images as i
 <small><sup>&#42;</sup> Equal contribution.</small>
 
 <div class="paper-box">
+  <a class="paper-box-image" href="{{ '/images/publications/more-opd.webp' | relative_url }}" target="_blank" rel="noopener">
+    <img src="{{ '/images/publications/more-opd.webp' | relative_url }}" width="1210" height="588" loading="lazy" decoding="async" alt="MoRE-OPD Figure 2 showing task-specific reward experts and privileged on-policy distillation">
+  </a>
+  <div class="paper-box-text" markdown="1">
+
+### [MoRE-OPD: Mixture of Reward Experts with On-Policy Distillation for Image Editing](https://openreview.net/forum?id=VhgZyX2wwP)
+
+**Yunzhe Xu** (co-first author)<br>
+*International Conference on Learning Representations (ICLR), 2027*<br>
+[OpenReview](https://openreview.net/forum?id=VhgZyX2wwP)
+
+MoRE-OPD distills task-specific reward experts into a single image editing evaluator through on-policy distillation, with oracle-generated rationales guiding the experts during training.
+
+  </div>
+</div>
+
+<div class="paper-box">
   <a class="paper-box-image" href="{{ '/images/publications/omnisf.webp' | relative_url }}" target="_blank" rel="noopener">
     <img src="{{ '/images/publications/omnisf.webp' | relative_url }}" width="1200" height="620" loading="lazy" decoding="async" alt="OmniSF architecture with spatial-frequency modulation and fusion">
   </a>
