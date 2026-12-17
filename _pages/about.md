@@ -9,9 +9,9 @@ redirect_from:
 
 # Yunzhe Xu (徐云哲) {#about-me}
 
-I am a master's student in Computer Science and Technology at the [School of Intelligence Science and Technology](https://is.nju.edu.cn/is_en/), Nanjing University, advised by [Prof. Ying Tai](https://tyshiwo.github.io/). I received my bachelor's degree in Intelligence Science and Technology from Nanjing University in 2026.
+I am a master's student at the [School of Intelligence Science and Technology](https://is.nju.edu.cn/is_en/), Nanjing University, advised by [Prof. Ying Tai](https://tyshiwo.github.io/). I received my bachelor's degree from the same school in 2026.
 
-My research focuses on computer vision and low-level vision, particularly efficient image restoration, face super-resolution, and high-resolution image generation. I am interested in how spatial and frequency-domain representations can improve image quality under practical compute constraints.
+My research interests include **multimodal generation and understanding**, with a particular focus on **multimodal large language models (MLLMs)**. I am especially interested in **post-training MLLMs**, building on my work on reward modeling and on-policy distillation for image editing in [MoRE-OPD](#more-opd-mixture-of-reward-experts-with-on-policy-distillation-for-image-editing).
 
 ## Projects {#projects}
 

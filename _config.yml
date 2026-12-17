@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Yunzhe Xu"
-description              : "Yunzhe Xu is a master’s student at Nanjing University working on image restoration, super-resolution, and high-resolution image generation."
+description              : "Yunzhe Xu is a master's student at Nanjing University interested in multimodal generation and understanding, with an emphasis on post-training multimodal large language models."
 url                      : "https://xueddie.github.io"
 repository               : "XuEddie/XuEddie.github.io"
 google_scholar_stats_use_cdn : true
