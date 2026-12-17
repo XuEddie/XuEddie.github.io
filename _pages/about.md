@@ -9,7 +9,7 @@ redirect_from:
 
 # Yunzhe Xu (徐云哲) {#about-me}
 
-I am a master's student in Computer Science and Technology at the [School of Intelligence Science and Technology](https://is.nju.edu.cn/is_en/), Nanjing University. I received my bachelor's degree in Intelligence Science and Technology from Nanjing University in 2026.
+I am a master's student in Computer Science and Technology at the [School of Intelligence Science and Technology](https://is.nju.edu.cn/is_en/), Nanjing University, advised by [Prof. Ying Tai](https://tyshiwo.github.io/). I received my bachelor's degree in Intelligence Science and Technology from Nanjing University in 2026.
 
 My research focuses on computer vision and low-level vision, particularly efficient image restoration, face super-resolution, and high-resolution image generation. I am interested in how spatial and frequency-domain representations can improve image quality under practical compute constraints.
 
@@ -130,10 +130,9 @@ We introduce ERR, a progressive frequency-decomposition framework for ultra-high
 
 ## Education {#education}
 
-- **Nanjing University** · M.S. in School of Intelligence Science and Technology · Sep 2026–present
-- **Nanjing University** · B.S. in School of Intelligence Science and Technology · Sep 2022–Jun 2026
+- *2026.09 - present*, M.S. in School of Intelligence Science and Technology, Nanjing University, advised by [Prof. Ying Tai](https://tyshiwo.github.io/).
+- *2022.09 - 2026.06*, B.S. in School of Intelligence Science and Technology, Nanjing University.
 
 ## Internships {#internships}
 
-- **Research Intern**, vivo BluePixel Team · 2026.04–2026.11<br>
-  Focused on multimodal post-training.
+- *2026.04 - 2026.11*, **Research Intern**, vivo BluePixel Team. Focused on multimodal post-training.
