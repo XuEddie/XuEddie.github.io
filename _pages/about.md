@@ -132,7 +132,7 @@ We introduce ERR, a progressive frequency-decomposition framework for ultra-high
 ## Education {#education}
 
 - **Nanjing University** · M.S. in School of Intelligence Science and Technology · Sep 2026–present
-- **Nanjing University** · B.S. in Intelligence Science and Technology · Sep 2022–Jun 2026
+- **Nanjing University** · B.S. in School of Intelligence Science and Technology · Sep 2022–Jun 2026
 
 ## Internships {#internships}
 
