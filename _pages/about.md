@@ -135,4 +135,4 @@ We introduce ERR, a progressive frequency-decomposition framework for ultra-high
 
 ## Internships {#internships}
 
-- *2026.04 - 2026.11*, **Research Intern**, vivo BluePixel Team. Focused on multimodal post-training.
+- *2026.04 - 2026.11*, **Research Intern**, vivo BluePixel Team. Focused on 4K image editing foundation models and multimodal post-training.
