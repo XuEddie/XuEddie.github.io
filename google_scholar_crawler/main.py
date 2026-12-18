@@ -11,17 +11,23 @@ from bs4 import BeautifulSoup
 def fetch_profile(scholar_id):
     response = requests.get(
         'https://scholar.google.com/citations',
-        params={'user': scholar_id, 'hl': 'en', 'pagesize': 100},
+        params={'user': scholar_id, 'hl': 'en'},
         headers={'User-Agent': 'Mozilla/5.0'},
         timeout=30,
     )
     response.raise_for_status()
     page = BeautifulSoup(response.text, 'html.parser')
     name = page.select_one('#gsc_prf_in')
-    citation_cell = page.select_one('#gsc_rsb_st tbody tr td.gsc_rsb_std')
-    if name is None or citation_cell is None:
-        raise RuntimeError('Google Scholar profile or citation count unavailable')
-    count = int(citation_cell.get_text(strip=True).replace(',', ''))
+    if name is None or name.get_text(strip=True) != 'Yunzhe Xu':
+        raise RuntimeError('Expected Google Scholar profile unavailable')
+    count = None
+    for row in page.select('#gsc_rsb_st tr'):
+        cells = row.find_all('td')
+        if len(cells) >= 2 and cells[0].get_text(strip=True) in ('Citations', 'Cited by'):
+            count = int(cells[1].get_text(strip=True).replace(',', ''))
+            break
+    if count is None:
+        raise RuntimeError('Google Scholar citation count unavailable')
     if count < 0:
         raise RuntimeError('Invalid citation count')
 
@@ -32,10 +38,9 @@ def fetch_profile(scholar_id):
         if title is None or citations is None:
             continue
         paper_ids = parse_qs(urlparse(title['href']).query).get('citation_for_view', [])
-        if paper_ids:
-            publications[paper_ids[0]] = {
-                'num_citations': int(citations.get_text(strip=True).replace(',', '') or '0')
-            }
+        value = citations.get_text(strip=True).replace(',', '').rstrip('*') or '0'
+        if paper_ids and value.isdigit():
+            publications[paper_ids[0]] = {'num_citations': int(value)}
 
     return {
         'name': name.get_text(strip=True),
