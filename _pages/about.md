@@ -2,6 +2,7 @@
 permalink: /
 title: "Yunzhe Xu"
 author_profile: true
+show_google_scholar_stats: true
 redirect_from:
   - /about/
   - /about.html

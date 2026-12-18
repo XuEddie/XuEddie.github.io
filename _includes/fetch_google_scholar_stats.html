@@ -1,19 +1,32 @@
 <script>
-    $(document).ready(function () {
-        {% if site.google_scholar_stats_use_cdn %}
-        var gsDataBaseUrl = 'https://cdn.jsdelivr.net/gh/{{ site.repository }}@'
-        {% else %}
-        var gsDataBaseUrl = 'https://raw.githubusercontent.com/{{ site.repository }}/'
-        {% endif %}
-        $.getJSON(gsDataBaseUrl + "google-scholar-stats/gs_data.json", function (data) {
-            var totalCitation = data['citedby']
-            document.getElementById('total_cit').innerHTML = totalCitation;
-            var citationEles = document.getElementsByClassName('show_paper_citations')
-            Array.prototype.forEach.call(citationEles, element => {
-                var paperId = element.getAttribute('data')
-                var numCitations = data['publications'][paperId]['num_citations']
-                element.innerHTML = '| Citations: ' + numCitations;
+    (function () {
+        var dataPath = 'google-scholar-stats/gs_data.json';
+        var rawUrl = 'https://raw.githubusercontent.com/{{ site.repository }}/' + dataPath;
+        var cdnUrl = 'https://cdn.jsdelivr.net/gh/{{ site.repository }}@' + dataPath;
+
+        function displayStats(data) {
+            if (!Number.isInteger(data.citedby) || data.citedby < 0) return;
+            var total = document.getElementById('total_cit');
+            if (total) {
+                total.textContent = ' (' + data.citedby.toLocaleString('en-US') + ' citations)';
+            }
+            document.querySelectorAll('.show_paper_citations').forEach(function (element) {
+                var publication = (data.publications || {})[element.getAttribute('data')];
+                if (publication && Number.isInteger(publication.num_citations)) {
+                    element.textContent = '| Citations: ' + publication.num_citations;
+                }
             });
-        });
-    })
+        }
+
+        function loadStats(url) {
+            return fetch(url).then(function (response) {
+                if (!response.ok) throw new Error('Citation data unavailable');
+                return response.json();
+            });
+        }
+
+        loadStats(rawUrl).catch(function () {
+            return loadStats(cdnUrl);
+        }).then(displayStats).catch(function () {});
+    })();
 </script>
